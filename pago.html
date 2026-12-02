@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Revisa el resumen de tu traslado y confirma el pago del servicio de ambulancia.">
+  <meta name="theme-color" content="#0B2A5B">
+  <title>Pago y confirmación · Medinet</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pagina="pago" data-encabezado="flujo" data-titulo="Resumen de tu servicio" data-paso="5" data-anterior="seguro.html">
+  <div class="app">
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+
+    <main class="contenido" id="contenido" tabindex="-1">
+      <!-- Resumen leído desde localStorage (lo llena pago.js) -->
+      <section id="vista-resumen" aria-label="Resumen del servicio">
+        <dl class="resumen" id="resumen"></dl>
+
+        <p class="total">
+          <span>Total</span>
+          <strong id="total"></strong>
+        </p>
+
+        <div class="alerta alerta--exito" id="nota-seguro" hidden></div>
+
+        <button type="button" class="metodo-pago" id="metodo-pago">
+          <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-tarjeta"></use></svg>
+          <span id="metodo-pago-texto"></span>
+          <svg class="icono icono--s" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg>
+        </button>
+
+        <p class="nota">
+          <svg class="icono icono--s" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-info"></use></svg>
+          Pago simulado: no se hace ningún cargo real ni se guardan datos de tarjeta.
+        </p>
+      </section>
+
+      <!-- Confirmación tras el pago -->
+      <section class="resultado" id="vista-confirmacion" tabindex="-1" aria-labelledby="titulo-confirmacion" hidden>
+        <span class="resultado__icono">
+          <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-check"></use></svg>
+        </span>
+        <h2 class="resultado__titulo" id="titulo-confirmacion">Pago confirmado</h2>
+        <p class="resultado__texto" id="confirmacion-texto"></p>
+        <p class="etiqueta etiqueta--azul" id="confirmacion-folio"></p>
+        <p class="resultado__texto">Abriendo el seguimiento…</p>
+        <a class="boton boton--primario boton--bloque" href="seguimiento.html">Ver seguimiento</a>
+      </section>
+    </main>
+
+    <div class="barra-accion" id="barra-pago">
+      <button type="button" class="boton boton--primario boton--bloque" id="boton-pagar">
+        <svg class="icono icono--s" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-candado"></use></svg>
+        Confirmar y pagar
+      </button>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/pago.js"></script>
+</body>
+</html>

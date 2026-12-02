@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Consulta si tu póliza de seguro médico cubre el servicio de ambulancia.">
+  <meta name="theme-color" content="#0B2A5B">
+  <title>Seguro médico · Medinet</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pagina="seguro" data-encabezado="flujo" data-titulo="Seguro médico" data-paso="4" data-anterior="cotizaciones.html">
+  <div class="app">
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+
+    <main class="contenido" id="contenido" tabindex="-1">
+      <form class="pila" id="form-seguro" novalidate>
+        <p class="intro intro--centrada">Consulta si tu póliza cubre el servicio y evita costos adicionales.</p>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="aseguradora">Aseguradora</label>
+          <select class="campo__control" id="aseguradora" name="aseguradora" aria-describedby="aseguradora-error" required>
+            <option value="">Elige tu aseguradora</option>
+          </select>
+          <p class="campo__error" id="aseguradora-error" role="alert"></p>
+        </div>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="poliza">Número de póliza</label>
+          <input class="campo__control" type="text" id="poliza" name="poliza" placeholder="Ej. 1234567890"
+                 inputmode="numeric" autocomplete="off" maxlength="15" aria-describedby="poliza-ayuda poliza-error" required>
+          <p class="campo__ayuda" id="poliza-ayuda">De 6 a 15 letras o números, sin espacios.</p>
+          <p class="campo__error" id="poliza-error" role="alert"></p>
+        </div>
+
+        <!-- Resultado de la verificación (lo llena seguro.js) -->
+        <div id="resultado-seguro" role="status" aria-live="polite"></div>
+      </form>
+    </main>
+
+    <div class="barra-accion">
+      <button type="submit" form="form-seguro" class="boton boton--primario boton--bloque" id="boton-seguro">Verificar cobertura</button>
+      <button type="button" class="boton boton--texto boton--bloque" id="boton-omitir">Omitir y continuar sin seguro</button>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/seguro.js"></script>
+</body>
+</html>

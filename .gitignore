@@ -1,0 +1,20 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Dependencias y registros (por si en el futuro se agregan herramientas)
+node_modules/
+*.log
+
+# Configuración local de herramientas
+.claude/
+
+# Material de referencia del proyecto: incluye datos personales del equipo
+# (nombres, matrículas, correos), así que no se publica en el repositorio.
+References/

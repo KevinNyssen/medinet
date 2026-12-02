@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Indica quién utilizará la ambulancia y sus necesidades especiales.">
+  <meta name="theme-color" content="#0B2A5B">
+  <title>Datos del paciente · Medinet</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pagina="paciente" data-encabezado="flujo" data-titulo="Datos del paciente" data-paso="2" data-anterior="traslado.html">
+  <div class="app">
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+
+    <main class="contenido" id="contenido" tabindex="-1">
+      <form class="pila pila--amplia" id="form-paciente" novalidate>
+        <fieldset>
+          <legend class="grupo__titulo">¿Quién utilizará el servicio?</legend>
+          <div class="segmentado">
+            <input class="solo-lectores" type="radio" name="quien" id="quien-yo" value="yo" checked>
+            <label class="segmentado__opcion" for="quien-yo">Yo</label>
+            <input class="solo-lectores" type="radio" name="quien" id="quien-otro" value="otro">
+            <label class="segmentado__opcion" for="quien-otro">Otra persona</label>
+          </div>
+        </fieldset>
+
+        <!-- Atajo para elegir un paciente del perfil (solo con "Otra persona") -->
+        <div id="pacientes-guardados" hidden>
+          <p class="grupo__titulo" id="titulo-guardados">Pacientes guardados</p>
+          <div class="chips" id="lista-guardados" role="group" aria-labelledby="titulo-guardados"></div>
+        </div>
+
+        <div class="formulario">
+          <div>
+            <div class="campo campo--fila">
+              <span class="campo__icono">
+                <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-perfil"></use></svg>
+              </span>
+              <div class="campo__cuerpo">
+                <label class="campo__etiqueta" for="nombre">Nombre</label>
+                <input class="campo__control" type="text" id="nombre" name="nombre" placeholder="Nombre y apellido"
+                       autocomplete="name" maxlength="60" aria-describedby="nombre-error" required>
+              </div>
+            </div>
+            <p class="campo__error" id="nombre-error" role="alert"></p>
+          </div>
+
+          <div>
+            <div class="campo campo--fila">
+              <span class="campo__icono">
+                <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-calendario"></use></svg>
+              </span>
+              <div class="campo__cuerpo">
+                <label class="campo__etiqueta" for="edad">Edad</label>
+                <input class="campo__control" type="number" id="edad" name="edad" placeholder="Años cumplidos"
+                       inputmode="numeric" min="0" max="120" step="1" aria-describedby="edad-error" required>
+              </div>
+            </div>
+            <p class="campo__error" id="edad-error" role="alert"></p>
+          </div>
+        </div>
+
+        <fieldset>
+          <legend class="grupo__titulo">Necesidades especiales <span class="grupo__opcional">(opcional)</span></legend>
+          <div class="chips">
+            <input class="solo-lectores" type="checkbox" name="necesidades" id="necesidad-silla" value="Silla de ruedas">
+            <label class="chip" for="necesidad-silla">Silla de ruedas</label>
+            <input class="solo-lectores" type="checkbox" name="necesidades" id="necesidad-camilla" value="Camilla">
+            <label class="chip" for="necesidad-camilla">Camilla</label>
+            <input class="solo-lectores" type="checkbox" name="necesidades" id="necesidad-asistencia" value="Asistencia">
+            <label class="chip" for="necesidad-asistencia">Asistencia</label>
+          </div>
+        </fieldset>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="notas">Notas adicionales <span class="grupo__opcional">(opcional)</span></label>
+          <textarea class="campo__control" id="notas" name="notas" rows="3" maxlength="200"
+                    placeholder="Ej. Vive en un tercer piso sin elevador."></textarea>
+        </div>
+      </form>
+    </main>
+
+    <div class="barra-accion">
+      <button type="submit" form="form-paciente" class="boton boton--primario boton--bloque">Continuar</button>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/paciente.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Compara las cotizaciones de los proveedores de ambulancias y elige una.">
+  <meta name="theme-color" content="#0B2A5B">
+  <title>Cotizaciones · Medinet</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pagina="cotizaciones" data-encabezado="flujo" data-titulo="Cotizaciones" data-paso="3" data-anterior="paciente.html">
+  <div class="app">
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+
+    <main class="contenido" id="contenido" tabindex="-1">
+      <!-- Recordatorio del traslado (lo llena cotizaciones.js) -->
+      <p class="trayecto" id="trayecto"></p>
+
+      <form id="form-cotizaciones" novalidate>
+        <fieldset aria-describedby="cotizaciones-error">
+          <legend class="solo-lectores">Elige un proveedor</legend>
+          <!-- Tarjetas de proveedores (las genera cotizaciones.js desde data.js) -->
+          <div class="cotizaciones" id="lista-cotizaciones"></div>
+        </fieldset>
+        <p class="campo__error" id="cotizaciones-error" role="alert"></p>
+
+        <button type="button" class="enlace-desplegable" id="boton-detalles" aria-expanded="false" aria-controls="detalles-proveedores">
+          <span id="texto-detalles">Ver detalles de cada proveedor</span>
+          <svg class="icono icono--s" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron-abajo"></use></svg>
+        </button>
+        <div class="acordeon" id="detalles-proveedores" hidden></div>
+      </form>
+    </main>
+
+    <div class="barra-accion">
+      <button type="submit" form="form-cotizaciones" class="boton boton--primario boton--bloque">Seleccionar</button>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/cotizaciones.js"></script>
+</body>
+</html>

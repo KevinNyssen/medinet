@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-labelledby="titulo-ambulancia">
+  <title id="titulo-ambulancia">Ambulancia</title>
+  <!-- Sirena -->
+  <rect x="40" y="12" width="11" height="6" rx="2.5" fill="#E53935"/>
+  <!-- Carrocería -->
+  <path d="M10 22a4 4 0 0 1 4-4h44a4 4 0 0 1 4 4v24H10z" fill="#FFFFFF" stroke="#B9CBE4" stroke-width="1.5"/>
+  <!-- Cabina -->
+  <path d="M62 25h12.4a4 4 0 0 1 3.3 1.7l7.5 10.8a4 4 0 0 1 .8 2.4V46H62z" fill="#FFFFFF" stroke="#B9CBE4" stroke-width="1.5"/>
+  <path d="M66 29h8.2l5.6 8.2H66z" fill="#BBD6F7"/>
+  <!-- Franja -->
+  <rect x="10.75" y="40" width="74.5" height="3.5" fill="#E53935"/>
+  <!-- Cruz -->
+  <path d="M33 21.5h6V26h4.5v6H39v4.5h-6V32h-4.5v-6H33z" fill="#1565D8"/>
+  <!-- Defensa -->
+  <rect x="8" y="45" width="80" height="4.5" rx="2.25" fill="#0B2A5B"/>
+  <!-- Ruedas -->
+  <circle cx="26" cy="49.5" r="7.5" fill="#0B2A5B"/>
+  <circle cx="26" cy="49.5" r="3.2" fill="#DDE3EC"/>
+  <circle cx="70" cy="49.5" r="7.5" fill="#0B2A5B"/>
+  <circle cx="70" cy="49.5" r="3.2" fill="#DDE3EC"/>
+</svg>

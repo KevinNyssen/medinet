@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="titulo-logo">
+  <title id="titulo-logo">Medinet</title>
+  <defs>
+    <linearGradient id="azul-logo" x1="14" y1="6" x2="60" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2F86F0"/>
+      <stop offset="1" stop-color="#0B2A5B"/>
+    </linearGradient>
+  </defs>
+  <!-- Líneas de velocidad -->
+  <g fill="#6FB1F7">
+    <rect x="3" y="22.5" width="11" height="3.5" rx="1.75"/>
+    <rect x="0" y="30.25" width="12" height="3.5" rx="1.75"/>
+    <rect x="5" y="38" width="8" height="3.5" rx="1.75"/>
+  </g>
+  <!-- Cruz médica -->
+  <path fill="url(#azul-logo)" d="M31 6h12a4 4 0 0 1 4 4v12h11a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H47v12a4 4 0 0 1-4 4H31a4 4 0 0 1-4-4V42H18a4 4 0 0 1-4-4V26a4 4 0 0 1 4-4h9V10a4 4 0 0 1 4-4z"/>
+  <!-- Línea de pulso -->
+  <path fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M18 32h9l3.5-8 5 16 4-11 2.5 3H58"/>
+</svg>

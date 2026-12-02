@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Consulta tus próximos traslados en ambulancia y el historial de servicios.">
+  <meta name="theme-color" content="#0B2A5B">
+  <title>Mis servicios · Medinet</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pagina="servicios" data-encabezado="titulo" data-titulo="Mis servicios">
+  <div class="app">
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+
+    <main class="contenido contenido--sin-relleno" id="contenido" tabindex="-1">
+      <div class="pestanas" role="tablist" aria-label="Mis servicios">
+        <button type="button" class="pestanas__tab" role="tab" id="tab-proximos" aria-controls="panel-proximos" aria-selected="true">Próximos</button>
+        <button type="button" class="pestanas__tab" role="tab" id="tab-historial" aria-controls="panel-historial" aria-selected="false" tabindex="-1">Historial</button>
+      </div>
+
+      <!-- Las tarjetas las genera servicios.js desde el estado guardado -->
+      <section class="panel" role="tabpanel" id="panel-proximos" aria-labelledby="tab-proximos" tabindex="0"></section>
+      <section class="panel" role="tabpanel" id="panel-historial" aria-labelledby="tab-historial" tabindex="0" hidden></section>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/servicios.js"></script>
+</body>
+</html>

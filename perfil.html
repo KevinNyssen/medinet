@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Tu perfil de Medinet: datos, pacientes, métodos de pago, seguros médicos y configuración.">
+  <meta name="theme-color" content="#1565D8">
+  <title>Perfil · Medinet</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-pagina="perfil" data-encabezado="perfil">
+  <div class="app">
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+    <!-- components.js inserta aquí el encabezado con el usuario -->
+
+    <main class="contenido contenido--sin-relleno" id="contenido" tabindex="-1">
+      <nav aria-label="Opciones del perfil">
+        <ul class="lista-opciones" role="list">
+          <li>
+            <button type="button" class="opcion" data-seccion="datos">
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-perfil"></use></svg>
+              <span>Mis datos</span>
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="opcion" data-seccion="pacientes">
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-usuarios"></use></svg>
+              <span>Mis pacientes</span>
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="opcion" data-seccion="pagos">
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-tarjeta"></use></svg>
+              <span>Métodos de pago</span>
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="opcion" data-seccion="seguros">
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-escudo"></use></svg>
+              <span>Seguros médicos</span>
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg>
+            </button>
+          </li>
+          <li>
+            <a class="opcion" href="ayuda.html">
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-botiquin"></use></svg>
+              <span>Guía de primeros auxilios</span>
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg>
+            </a>
+          </li>
+          <li>
+            <a class="opcion" href="ayuda.html#soporte">
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-ayuda"></use></svg>
+              <span>Centro de ayuda</span>
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg>
+            </a>
+          </li>
+          <li>
+            <button type="button" class="opcion" data-seccion="configuracion">
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-ajustes"></use></svg>
+              <span>Configuración</span>
+              <svg class="icono" aria-hidden="true" focusable="false"><use href="assets/icons.svg#i-chevron"></use></svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <p class="nota nota--centrada bloque">Medinet 1.0, prototipo de demostración</p>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/perfil.js"></script>
+</body>
+</html>
